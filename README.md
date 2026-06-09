@@ -43,7 +43,7 @@ A glimpse into the engineering structure:
 
 Some of the highlight projects showcased in this portfolio:
 
-1. **Dely Sign** - Client-side PDF signing tool (Privacy-first, GPU Rendered).
+1. **Dely PDF** - Client-side local PDF utility platform (Privacy-first, 20+ tools, Web Workers).
 2. **Narajiwa** - Mental health superapp with real-time consultation.
 3. **Dely Labs** - Experimental playground for developer productivity tools.
 

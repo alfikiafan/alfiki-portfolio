@@ -16,7 +16,7 @@ const currentHeadline = computed(() =>
 const currentDesc = computed(() =>
 	isML.value
 		? "Gemastik XVI Gold Medalist & IEEE Author. Specializing in Computer Vision efficiency."
-		: "Founder of Dely Labs. Creator of Dely Sign. I build high-standard applications that prioritize privacy."
+		: "Founder of Dely Labs. Creator of Dely PDF. I build high-standard applications that prioritize privacy."
 );
 
 const socialLinks = [

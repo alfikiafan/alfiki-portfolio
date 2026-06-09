@@ -15,6 +15,15 @@ const project = computed(() => projects.find((p) => p.id === projectId));
 if (!project.value) {
 	router.push("/");
 }
+
+useSeoMeta({
+	title: () => project.value ? `${project.value.title} | Alfiki Diastama` : "Project Detail",
+	ogTitle: () => project.value ? `${project.value.title} | Alfiki Diastama` : "Project Detail",
+	description: () => project.value?.desc || "",
+	ogDescription: () => project.value?.desc || "",
+	ogImage: () => project.value?.image || "/images/og-image.png",
+	twitterCard: "summary_large_image",
+});
 </script>
 
 <template>

@@ -40,6 +40,13 @@ export const usePortfolio = () => {
 
 	const experience = [
 		{
+			role: "Information Technology Developer",
+			company: "MIU Global Pte Ltd",
+			period: "Jan 2026 - May 2026",
+			type: "Internship",
+			desc: "Built responsive websites using WordPress (ACF Pro) and Framer CMS, deploying advanced features like a real-time AJAX search module with custom input debouncing. Optimized platform performance by migrating legacy jQuery to Vanilla JS, writing React code overrides to bypass Framer limits, and building Python scripts to automate bulk data migrations while managing end-to-end QA, documentation, and production deployments.",
+		},
+		{
 			role: "Software Engineer",
 			company: "Narajiwa",
 			period: "Jun 2025 - Present",

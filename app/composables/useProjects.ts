@@ -4,38 +4,38 @@ export const useProjects = () => {
 		// TIER 1: FEATURED (Home & Detail)
 		// ==========================================
 		{
-			id: "dely-sign",
+			id: "dely-pdf",
 			tier: 1,
-			title: "Dely Sign",
+			title: "Dely PDF",
 			category: "Web App",
-			year: "2025 - Present",
-			tags: ["Web App", "Privacy", "Tool"],
-			image: "/images/dely-sign.webp",
-			desc: "A privacy-first PDF tool designed for performance and zero-knowledge security.",
+			year: "2026 - Present",
+			tags: ["Web App", "Privacy", "PWA"],
+			image: "/images/dely-pdf.webp",
+			desc: "A high-performance, local-first PDF manipulation platform providing 20+ privacy-centric tools running entirely in the browser.",
 			impactStory: {
 				problem:
-					"Users hesitate to upload sensitive documents to third-party servers for signing.",
+					"Uploading sensitive documents to online PDF tools exposes user data to privacy risks and violates strict data protection regulations.",
 				solution:
-					"Engineered a 100% client-side rendering engine using GPU acceleration.",
+					"Engineered a local-first browser processing ecosystem leveraging Web Workers and IndexedDB.",
 				result:
-					"Zero data leaks (GDPR compliant) & native-app performance in-browser.",
+					"100% data privacy with 0 bytes uploaded to servers, zero hosting/processing overhead, and off-grid offline capability.",
 			},
 
 			challenge:
-				"The initial implementation suffered from performance bottlenecks during zoom operations due to CPU-heavy re-rendering. Additionally, implementing a 'Transparent Signature' feature from raw camera input without server-side processing required complex pixel manipulation logic.",
+				"Running intensive PDF operations (merging, compression, page enhancements) client-side often freezes the browser's main thread and triggers memory exhaustion or browser storage quota crashes for larger files.",
 			solution:
-				"I architected a custom rasterization pipeline that converts PDF viewports into high-resolution static assets, offloading rendering tasks to the GPU for butter-smooth zooming. For signatures, I built a luminance-detection algorithm to isolate and extract strokes instantly on the client side.",
+				"I built an asynchronous Web Worker architecture utilizing pdf-lib and pdf.js v5. To optimize memory footprint, I implemented an LRU Document Cache (capped at 3 concurrent documents) and integrated a non-destructive storage cleanup scheduler protecting active sessions from IndexedDB storage limits.",
 			keyFeatures: [
-				"100% Client-Side (Zero Server Latency)",
-				"GPU-Accelerated Zoom & Pan",
-				"Auto-Transparent Signature Algorithm",
-				"Smart History API (Undo/Redo)",
-				"PWA Offline Capable",
+				"20+ High-Performance Local PDF Tools",
+				"Multi-threaded Processing via Web Workers & Wasm",
+				"Seamless Multi-Tool Workspace Sessions",
+				"Automated IndexedDB Quota Management",
+				"Full Offline Capabilities (PWA & Service Worker)",
 			],
-			tech: ["Vue 3", "Vite", "Konva", "pdf-lib", "IndexedDB"],
-			link: "https://sign.delylabs.com",
+			tech: ["React 19", "React Router v7", "Zustand", "Tailwind CSS 4", "pdf-lib", "IndexedDB"],
+			link: "https://delypdf.com",
 			featured: true,
-			stats: "v1.5 Public Release",
+			stats: "20+ Tools • Local-First",
 		},
 		{
 			id: "narajiwa",
@@ -75,6 +75,37 @@ export const useProjects = () => {
 		// ==========================================
 		// TIER 2: DELY SUITE
 		// ==========================================
+		{
+			id: "dely-sign",
+			tier: 2,
+			title: "Dely Sign",
+			category: "Web App",
+			year: "2025 - Present",
+			tags: ["Web App", "Privacy", "Tool"],
+			desc: "A privacy-first PDF signing tool designed for performance and zero-knowledge security using GPU acceleration.",
+			impactStory: {
+				problem:
+					"Users hesitate to upload sensitive documents to third-party servers for signing.",
+				solution:
+					"Engineered a 100% client-side rendering engine using GPU acceleration.",
+				result:
+					"Zero data leaks (GDPR compliant) & native-app performance in-browser.",
+			},
+			challenge:
+				"The initial implementation suffered from performance bottlenecks during zoom operations due to CPU-heavy re-rendering. Additionally, implementing a 'Transparent Signature' feature from raw camera input without server-side processing required complex pixel manipulation logic.",
+			solution:
+				"I architected a custom rasterization pipeline that converts PDF viewports into high-resolution static assets, offloading rendering tasks to the GPU for butter-smooth zooming. For signatures, I built a luminance-detection algorithm to isolate and extract strokes instantly on the client side.",
+			keyFeatures: [
+				"100% Client-Side (Zero Server Latency)",
+				"GPU-Accelerated Zoom & Pan",
+				"Auto-Transparent Signature Algorithm",
+				"Smart History API (Undo/Redo)",
+				"PWA Offline Capable",
+			],
+			tech: ["Vue 3", "Vite", "Konva", "pdf-lib", "IndexedDB"],
+			link: "https://sign.delylabs.com",
+			featured: false,
+		},
 		{
 			id: "dely-terbilang",
 			tier: 2,

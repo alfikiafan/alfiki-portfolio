@@ -21,10 +21,10 @@ export const useSkills = () => {
 
 		// 2. HARD SKILLS (5-8 Items)
 		techStack: [
+			{ name: "React", icon: "logos:react" },
 			{ name: "Vue 3", icon: "logos:vue" },
 			{ name: "Laravel", icon: "logos:laravel" },
 			{ name: "TensorFlow", icon: "logos:tensorflow" },
-			{ name: "React", icon: "logos:react" },
 			{ name: "Python", icon: "logos:python" },
 			{ name: "Java", icon: "logos:java" },
 			{ name: "Tailwind CSS", icon: "logos:tailwindcss-icon" },
