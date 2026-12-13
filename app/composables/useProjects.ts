@@ -103,7 +103,7 @@ export const useProjects = () => {
 				"PWA Offline Capable",
 			],
 			tech: ["Vue 3", "Vite", "Konva", "pdf-lib", "IndexedDB"],
-			link: "https://sign.delylabs.com",
+			link: "https://sign.alfiki.my.id",
 			featured: false,
 		},
 		{
@@ -115,7 +115,7 @@ export const useProjects = () => {
 			tags: ["Web App", "Privacy", "Tool"],
 			desc: "An advanced number-to-text converter capable of handling extreme precision (up to 64 digits).",
 			tech: ["JavaScript", "BigInt", "SheetJS"],
-			link: "https://terbilang.delylabs.com",
+			link: "https://terbilang.alfiki.my.id",
 			featured: false,
 		},
 		{
@@ -127,7 +127,7 @@ export const useProjects = () => {
 			tags: ["Web App", "Privacy", "Tool"],
 			desc: "Text and code comparison tool utilizing Diff algorithms to highlight changes and detect plagiarism.",
 			tech: ["Vue 3", "Diff Algo"],
-			link: "https://compare.delylabs.com",
+			link: "https://compare.alfiki.my.id",
 			featured: false,
 		},
 		{
@@ -139,7 +139,7 @@ export const useProjects = () => {
 			tags: ["Web App", "Privacy", "Tool"],
 			desc: "A suite of text manipulation tools (Case Converter, Cleaner, Sorter) designed for quick developer tasks.",
 			tech: ["Vue 3", "Regex"],
-			link: "https://kit.delylabs.com",
+			link: "https://kit.alfiki.my.id",
 			featured: false,
 		},
 
@@ -155,7 +155,7 @@ export const useProjects = () => {
 			tags: ["Web App", "Company Profile"],
 			desc: "The parent brand and experimental playground for a suite of client-side productivity tools. Born from personal engineering frustrations, focused on document manipulation and developer utilities.",
 			tech: ["Nuxt", "Tailwind", "Motion"],
-			link: "https://delylabs.com",
+			link: "https://delylabs.alfiki.my.id",
 			image: "",
 			featured: false,
 		},

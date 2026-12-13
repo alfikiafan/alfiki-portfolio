@@ -7,7 +7,7 @@ const socials = [
 	{
 		name: "Email",
 		icon: "heroicons:envelope-solid",
-		url: "mailto:alfiki.diastama@gmail.com",
+		url: "mailto:hello@alfiki.my.id",
 	},
 	{
 		name: "LinkedIn",

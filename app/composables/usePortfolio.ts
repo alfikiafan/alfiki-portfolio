@@ -5,7 +5,7 @@ export const usePortfolio = () => {
 		summary:
 			"Bridging the gap between rigorous Machine Learning research and user-centric, privacy-first software engineering.",
 		location: "Surakarta, Indonesia",
-		email: "alfiki.diastama@gmail.com",
+		email: "hello@alfiki.my.id",
 		github: "https://github.com/alfikiafan",
 		linkedin: "https://linkedin.com/in/alfiki",
 		resume: "", //

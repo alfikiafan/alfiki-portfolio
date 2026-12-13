@@ -72,7 +72,7 @@ const links = [
 				</NuxtLink>
 
 				<a
-					href="mailto:alfiki.diastama@gmail.com"
+					href="mailto:hello@alfiki.my.id"
 					target="_blank"
 					class="px-5 py-2 rounded-full bg-slate-800 border border-slate-700 hover:border-primary-500/50 hover:bg-slate-700 text-slate-200 hover:text-white font-bold text-sm transition-all"
 				>
@@ -121,7 +121,7 @@ const links = [
 				</div>
 
 				<a
-					href="mailto:alfiki.diastama@gmail.com"
+					href="mailto:hello@alfiki.my.id"
 					target="_blank"
 					class="mt-2 w-full text-center py-3 rounded-xl bg-slate-800 border border-slate-700 text-white font-medium hover:bg-slate-700 transition-all flex justify-center items-center gap-2"
 				>
